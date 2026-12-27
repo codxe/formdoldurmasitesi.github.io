@@ -1,0 +1,94 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex; /*elemanları yan yana dizer*/
+    flex-direction: column; /*Başlık, form ve sonuç alanını alt alta dizer.*/
+    align-items: center; /*dikey ortalama*/
+    justify-content: center; /*yatay ortalama*/
+    font-family: Arial;
+}
+
+#bilgiformu{
+    background-color: #f2f2f2;
+    width: 300px;
+    padding: 24px 30px;
+    border-radius: 12px;
+    box-shadow: 2px 4px darkgray;
+    transition: transform 0.2s ease;
+}
+
+
+
+/* Her etiket ve kutu aynı satırda */ /*divler standart olarak alt alta gelir*/
+.form-satir {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.form-satir label {
+  margin: 0;
+}
+
+/* Inputların görünümü */
+#bilgiformu .form-satir input {
+  padding: 10px 5px;
+  border-radius: 5px;
+  background-color: #fff;
+  border: 1px solid #cbd5e1;
+  font-size: 12px;
+}
+
+#bilgiformu input {
+  transition: border-color 0.4s ease, box-shadow 0.4s ease; /*tıklanıldığında geçişi animasyonlu yaptık*/
+  
+}
+
+#bilgiformu input:focus {
+  border-color: darkgray;
+  box-shadow: 0 0 0 3px black;
+  outline: none;
+  border-radius: 3px;
+}
+
+#bilgiformu button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  width: fit-content;/*butonun genişliğini yazıya ve padding değerine göre ayarlar.*/
+  margin: 20px auto;/*butonu ortalar*/
+
+  
+}
+#sonuc{
+  display: none;
+  margin: 8px;
+  background-color: darkgray;
+  color: white;
+  border-radius: 9px;
+  white-space: pre-line;
+  padding: 10px 12px;
+}
+
+button {
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05); /*üzerine gelince büyüdü*/
+}
+
+button:active {
+    transform: scale(0.95); /*tıklanınca küçüldü*/
+}
